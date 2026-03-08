@@ -1,0 +1,14 @@
+name,url,type,selector_title,selector_content,selector_link,max_items
+Hacker News,https://news.ycombinator.com,tech,.titleline > a,null,.titleline > a,30
+Lobsters,https://lobste.rs,tech,.u-url,null,.u-url,30
+Reddit Programming,https://old.reddit.com/r/programming,sns,.title a.title,null,.title a.title,25
+Reddit Technology,https://old.reddit.com/r/technology,sns,.title a.title,null,.title a.title,25
+Dev.to,https://dev.to,tech,.crayons-story__title a,null,.crayons-story__title a,20
+Hashnode Feed,https://hashnode.com/featured,tech,h1 a,null,h1 a,20
+TechCrunch,https://techcrunch.com,tech,h3 a,null,h3 a,20
+The Verge,https://www.theverge.com,tech,h2 a,null,h2 a,20
+Ars Technica,https://arstechnica.com,tech,h2 a,null,h2 a,20
+Product Hunt,https://www.producthunt.com,tech,h3 a,null,h3 a,15
+GitHub Trending,https://github.com/trending,tech,h2.h3 a,p.col-9,h2.h3 a,25
+Echo JS,https://www.echojs.com,tech,h2 a,null,h2 a,30
+Slashdot,https://slashdot.org,tech,.story-title a,null,.story-title a,20
