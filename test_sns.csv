@@ -1,0 +1,6 @@
+name,url,type,selector_title,selector_content,selector_link,max_items
+X (Twitter),https://x.com/explore,sns,article div[data-testid="tweetText"],null,article a[href*="/status/"],10
+Threads,https://www.threads.net,sns,div[class] span,null,a[href*="/post/"],10
+Instagram,https://www.instagram.com/explore/,sns,article a,null,article a,10
+LinkedIn,https://www.linkedin.com/feed/,sns,.feed-shared-update-v2__description,null,.feed-shared-update-v2 a,10
+Facebook,https://www.facebook.com,sns,div[role="article"] span,null,div[role="article"] a,10
